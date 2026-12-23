@@ -1,0 +1,113 @@
+cv:
+  name: DHRUV MINESH PATEL
+  location: Bengaluru, India
+  email: dhruvmpatelofficial@gmail.com
+  phone: +91 97267 29500
+  social_networks:
+    - network: GitHub
+      username: dhruvmpatel
+    - network: LinkedIn
+      username: dhruvmpatel
+
+  sections:
+    summary:
+      - >-
+        Computer Science & Data Science engineer with hands-on internship experience across
+        quantitative finance, computer vision, backend engineering, and production AI systems.
+        Builds end-to-end software, RAG pipelines, agentic workflows, ML models, and interactive
+        React/BI dashboards using Python, SQL, FastAPI, PyTorch, and LangChain.
+
+    technical_skills:
+      - label: Languages & Backend
+        details: Python, SQL, FastAPI, Flask, REST APIs, Async Python, SQLAlchemy, Git, Docker
+      - label: AI / LLM Engineering
+        details: LLMs, RAG, GraphRAG, Agentic AI, MCP, Prompt Engineering, Embeddings, LangChain, Gemini API, Knowledge Graphs, Semantic Search, Vector Retrieval, AI Evaluation
+      - label: Data Science & ML
+        details: Pandas, NumPy, Scikit-learn, Random Forest, Clustering, LSTM, CNNs, Transfer Learning, SHAP, Statistical Analysis, Hypothesis Testing, Feature Engineering, EDA
+      - label: Computer Vision
+        details: PyTorch, ONNX, OpenCV, YOLOv8/YOLO11, ByteTrack, MediaPipe, Pose Estimation, Object Tracking
+      - label: Databases & Visualization
+        details: PostgreSQL, MySQL, Neo4j, SQLite, Power BI, Matplotlib, Seaborn, React Dashboards
+
+    experience:
+      - company: NJ Group
+        position: Data Analyst Intern
+        location: Surat, Gujarat
+        start_date: 2026-01
+        end_date: 2026-03
+        highlights:
+          - Engineered a 10-factor quantitative screening pipeline across ~500 equities per review cycle (1,102 stocks over 37 half-yearly reviews, 2006–2024), combining clustering, percentile ranking, correlation, and combinatorial factor analysis.
+          - Applied Random Forest and SHAP to quantify feature/factor importance, validated with an out-of-sample split and survivorship audit.
+          - Built a 7-page interactive analytics dashboard over 18,865 stock-period observations for Top-N equity screening by factor, sector, benchmark-adjusted alpha, and historical trends.
+
+      - company: Vinfotech
+        position: Computer Vision Intern
+        location: Indore, Madhya Pradesh
+        start_date: 2025-04
+        end_date: 2025-05
+        highlights:
+          - Built 6 end-to-end CV and sports video analytics pipelines for cricket, football, and tennis (shot classification, bat swing, ball/player tracking, umpire signals) using YOLOv8/YOLO11, ByteTrack, OpenCV, and MediaPipe on manually annotated custom datasets, achieving ~92% detection accuracy.
+          - Engineered trajectory, motion, and pose-keypoint extraction systems for Random Forest and LSTM classifiers across static and dynamic gesture recognition, achieving ~0.88 F1-score and accelerating downstream dataset generation.
+
+      - company: Elite Technocrats
+        position: Python Development Intern
+        location: Surat, Gujarat
+        start_date: 2024-04
+        end_date: 2024-05
+        highlights:
+          - Developed Python and SQL-based backend applications with structured SQLite-backed pipelines, implementing automated data cleaning, reporting, and backend workflow validation.
+
+    projects:
+      - name: Hybrid Graph + Vector RAG System
+        summary: GitHub
+        highlights:
+          - Built a Graph RAG pipeline using Neo4j, LLMs, and semantic embeddings to convert unstructured documents into a persistent knowledge graph.
+          - Implemented hybrid retrieval (vector + graph traversal), structured entity-relationship extraction, and grounded answer generation with source-aware citations.
+
+      - name: Agentic NL-to-SQL Analytics Assistant
+        summary: GitHub
+        highlights:
+          - Built an MCP-enabled analytics assistant with FastAPI, LangChain, PostgreSQL, and LLMs to translate natural language questions into validated SQL queries and business insights.
+          - Designed an autonomous agent workflow for schema discovery, query generation, execution, and result interpretation with self-correcting error recovery.
+
+      - name: Project Health Reporting AI Agent
+        summary: GitHub
+        highlights:
+          - Developed an AI-assisted reporting system combining deterministic weighted scoring of 10 health signals with LLM-based risk extraction to turn project schedules and stakeholder updates into auditable executive ratings and automated PowerPoint reports.
+
+      - name: Premier League Historical Analytics 2000–2026
+        summary: Live Demo | GitHub
+        highlights:
+          - Analyzed 9,880 matches (26 seasons) in Pandas and SQL to derive team, attacking, disciplinary, and referee metrics.
+          - Built and deployed an interactive React dashboard covering title/relegation races, H2H, HT–FT outcomes, home/away form, scoring, shots, and team rankings.
+
+      - name: Scene Classification & PPE Helmet Detection Systems
+        summary: GitHub
+        highlights:
+          - Fine-tuned ResNet18 on 6 scene classes (94.2% test accuracy, macro F1 0.94 on 3,000 images) using Kaggle GPUs with mixed precision and cosine LR, exporting to ONNX for fast CPU inference.
+          - Built an industrial worker-safety vision pipeline combining YOLO person detection with fine-tuned EfficientNet-B0 helmet/color classification (94.4% accuracy, F1 0.945).
+
+      - name: Kahani Saathi (Voice-First AI Storytelling App)
+        summary: Live Demo | GitHub
+        highlights:
+          - Shipped a voice-first storytelling application in Hindi, English, and Hinglish using speech recognition, Gemini story generation with child-safety guardrails, and streamed Gemini TTS for Scaler × Flow Build for Bharat.
+
+    education:
+      - institution: CHRIST University, Bengaluru
+        area: Computer Science & Data Science (Honours: AI/ML)
+        degree: B.Tech
+        start_date: 2022-08
+        end_date: 2026-05
+        highlights:
+          - "GPA: 3.85/4 (CGPA 9.62) · 2× Meritorious Scholarship · Final Year Placement Coordinator"
+
+design:
+  theme: engineeringresumes
+  page:
+    size: a4
+    top_margin: 0.4in
+    bottom_margin: 0.4in
+    left_margin: 0.4in
+    right_margin: 0.4in
+  text:
+    font_size: 9.2pt
