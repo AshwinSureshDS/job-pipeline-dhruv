@@ -1,0 +1,33 @@
+name: Tailor and Build Resume
+on:
+  workflow_dispatch:
+    inputs:
+      company_name:
+        description: 'Company and Role Name'
+        required: true
+      job_description:
+        description: 'Paste full Job Description here'
+        required: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install rendercv[full] google-generativeai pyyaml
+      - name: Tailor Resume with Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          JOB_DESCRIPTION: ${{ github.event.inputs.job_description }}
+        run: python tailor.py
+      - name: Render PDF
+        run: rendercv render tailored_resume.yaml -o ${{ github.event.inputs.company_name }}_Resume.pdf
+      - name: Upload Tailored PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ github.event.inputs.company_name }}-Resume
+          path: "*.pdf"
